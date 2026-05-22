@@ -1,0 +1,454 @@
+{
+  "seed": 26518,
+  "hero_name": "player_2",
+  "seat_sources": {
+    "player_0": "checkpoint",
+    "player_1": "checkpoint",
+    "player_2": "hero",
+    "player_3": "solid_reg",
+    "player_4": "nit_reg",
+    "player_5": "checkpoint"
+  },
+  "steps": [
+    {
+      "step_index": 0,
+      "actor": "player_5",
+      "actor_source": "checkpoint",
+      "is_hero": false,
+      "street": "preflop",
+      "pot": 3.0,
+      "call_cost": 2.0,
+      "stacks": [
+        100,
+        100,
+        100,
+        99,
+        98,
+        100
+      ],
+      "reward_before_action": 0.0,
+      "legal_actions": [
+        "fold",
+        "check_call",
+        "raise_full_pot",
+        "all_in"
+      ],
+      "chosen_action": "fold"
+    },
+    {
+      "step_index": 1,
+      "actor": "player_0",
+      "actor_source": "checkpoint",
+      "is_hero": false,
+      "street": "preflop",
+      "pot": 3.0,
+      "call_cost": 2.0,
+      "stacks": [
+        100,
+        100,
+        100,
+        99,
+        98,
+        100
+      ],
+      "reward_before_action": 0.0,
+      "legal_actions": [
+        "fold",
+        "check_call",
+        "raise_full_pot",
+        "all_in"
+      ],
+      "chosen_action": "fold"
+    },
+    {
+      "step_index": 2,
+      "actor": "player_1",
+      "actor_source": "checkpoint",
+      "is_hero": false,
+      "street": "preflop",
+      "pot": 3.0,
+      "call_cost": 2.0,
+      "stacks": [
+        100,
+        100,
+        100,
+        99,
+        98,
+        100
+      ],
+      "reward_before_action": 0.0,
+      "legal_actions": [
+        "fold",
+        "check_call",
+        "raise_full_pot",
+        "all_in"
+      ],
+      "chosen_action": "raise_full_pot"
+    },
+    {
+      "step_index": 3,
+      "actor": "player_2",
+      "actor_source": "hero",
+      "is_hero": true,
+      "street": "preflop",
+      "pot": 6.0,
+      "call_cost": 3.0,
+      "stacks": [
+        100,
+        97,
+        100,
+        99,
+        98,
+        100
+      ],
+      "reward_before_action": 0.0,
+      "legal_actions": [
+        "fold",
+        "check_call",
+        "raise_full_pot",
+        "all_in"
+      ],
+      "chosen_action": "raise_full_pot",
+      "hero_visible_cards": [
+        "9H",
+        "8D"
+      ],
+      "shaping_penalty": 0.0,
+      "shaping_reason": null,
+      "preflop_strength": 0.26771653543307083,
+      "strength_bucket": "weak"
+    },
+    {
+      "step_index": 4,
+      "actor": "player_3",
+      "actor_source": "solid_reg",
+      "is_hero": false,
+      "street": "preflop",
+      "pot": 12.0,
+      "call_cost": 5.0,
+      "stacks": [
+        100,
+        97,
+        94,
+        99,
+        98,
+        100
+      ],
+      "reward_before_action": 0.0,
+      "legal_actions": [
+        "fold",
+        "check_call",
+        "raise_half_pot",
+        "raise_full_pot",
+        "all_in"
+      ],
+      "chosen_action": "fold"
+    },
+    {
+      "step_index": 5,
+      "actor": "player_4",
+      "actor_source": "nit_reg",
+      "is_hero": false,
+      "street": "preflop",
+      "pot": 12.0,
+      "call_cost": 4.0,
+      "stacks": [
+        100,
+        97,
+        94,
+        99,
+        98,
+        100
+      ],
+      "reward_before_action": 0.0,
+      "legal_actions": [
+        "fold",
+        "check_call",
+        "raise_half_pot",
+        "raise_full_pot",
+        "all_in"
+      ],
+      "chosen_action": "fold"
+    },
+    {
+      "step_index": 6,
+      "actor": "player_1",
+      "actor_source": "checkpoint",
+      "is_hero": false,
+      "street": "preflop",
+      "pot": 12.0,
+      "call_cost": 3.0,
+      "stacks": [
+        100,
+        97,
+        94,
+        99,
+        98,
+        100
+      ],
+      "reward_before_action": 0.0,
+      "legal_actions": [
+        "fold",
+        "check_call",
+        "raise_half_pot",
+        "raise_full_pot",
+        "all_in"
+      ],
+      "chosen_action": "all_in"
+    },
+    {
+      "step_index": 7,
+      "actor": "player_2",
+      "actor_source": "hero",
+      "is_hero": true,
+      "street": "preflop",
+      "pot": 109.0,
+      "call_cost": 94.0,
+      "stacks": [
+        100,
+        0,
+        94,
+        99,
+        98,
+        100
+      ],
+      "reward_before_action": 0.0,
+      "legal_actions": [
+        "fold",
+        "check_call"
+      ],
+      "chosen_action": "fold",
+      "hero_visible_cards": [
+        "9H",
+        "8D"
+      ],
+      "shaping_penalty": 0.0,
+      "shaping_reason": null,
+      "preflop_strength": 0.26771653543307083,
+      "strength_bucket": "weak"
+    }
+  ],
+  "showdown_profiles_before": {
+    "player_0": {
+      "showdown_count": 155,
+      "observed_hands": 511,
+      "weak_large_bet_showdown_rate": 0.8452712379811651,
+      "strong_large_bet_showdown_rate": 0.024063951405109578,
+      "preflop_looseness": 0.990267278730613,
+      "call_down_stickiness": 0.9051133899951749,
+      "aggression_frequency": 0.2288993226207685,
+      "preflop_raise_showdown_rate": 0.8174385284033809,
+      "fold_to_reraise_rate": 0.07330915883279891,
+      "preflop_aggression_rate": 0.1272099721696801,
+      "flop_aggression_rate": 0.7234299381917113,
+      "turn_aggression_rate": 0.5082281568,
+      "river_aggression_rate": 0.0,
+      "confidence": 1.0
+    },
+    "player_1": {
+      "showdown_count": 150,
+      "observed_hands": 511,
+      "weak_large_bet_showdown_rate": 0.9253333394279437,
+      "strong_large_bet_showdown_rate": 0.04019881129695069,
+      "preflop_looseness": 0.8754267688169977,
+      "call_down_stickiness": 0.7027550496117358,
+      "aggression_frequency": 0.33188244863074,
+      "preflop_raise_showdown_rate": 0.9697692523693442,
+      "fold_to_reraise_rate": 0.13528291240348456,
+      "preflop_aggression_rate": 0.3319673747231491,
+      "flop_aggression_rate": 0.4843859247342093,
+      "turn_aggression_rate": 0.44508664028544004,
+      "river_aggression_rate": 0.2376,
+      "confidence": 1.0
+    },
+    "player_2": {
+      "showdown_count": 155,
+      "observed_hands": 511,
+      "weak_large_bet_showdown_rate": 0.9261590381854143,
+      "strong_large_bet_showdown_rate": 0.0019361083792794414,
+      "preflop_looseness": 0.7512194380559676,
+      "call_down_stickiness": 0.9924519972128971,
+      "aggression_frequency": 0.4854187605590039,
+      "preflop_raise_showdown_rate": 0.9986609339838481,
+      "fold_to_reraise_rate": 0.023846091244384648,
+      "preflop_aggression_rate": 0.5418331900369817,
+      "flop_aggression_rate": 0.5318061830315142,
+      "turn_aggression_rate": 0.3056979168,
+      "river_aggression_rate": 0.18,
+      "confidence": 1.0
+    },
+    "player_3": {
+      "showdown_count": 150,
+      "observed_hands": 511,
+      "weak_large_bet_showdown_rate": 0.6710163524646264,
+      "strong_large_bet_showdown_rate": 0.148168836708814,
+      "preflop_looseness": 0.8176642885257612,
+      "call_down_stickiness": 0.7606090077051286,
+      "aggression_frequency": 0.2853267468314479,
+      "preflop_raise_showdown_rate": 0.9878825581841537,
+      "fold_to_reraise_rate": 0.04190083122301065,
+      "preflop_aggression_rate": 0.31870483281495915,
+      "flop_aggression_rate": 0.25835273305019635,
+      "turn_aggression_rate": 0.1476,
+      "river_aggression_rate": 0.0,
+      "confidence": 1.0
+    },
+    "player_4": {
+      "showdown_count": 160,
+      "observed_hands": 511,
+      "weak_large_bet_showdown_rate": 0.8242318320794888,
+      "strong_large_bet_showdown_rate": 0.12354250538646247,
+      "preflop_looseness": 0.6950290571570635,
+      "call_down_stickiness": 0.6882587806069487,
+      "aggression_frequency": 0.17071478333050863,
+      "preflop_raise_showdown_rate": 0.7295412705105552,
+      "fold_to_reraise_rate": 0.1190207408905787,
+      "preflop_aggression_rate": 0.12117710254911672,
+      "flop_aggression_rate": 0.45445419038112855,
+      "turn_aggression_rate": 0.3276,
+      "river_aggression_rate": 0.0,
+      "confidence": 1.0
+    },
+    "player_5": {
+      "showdown_count": 161,
+      "observed_hands": 511,
+      "weak_large_bet_showdown_rate": 0.6183884299699296,
+      "strong_large_bet_showdown_rate": 0.03648312340857176,
+      "preflop_looseness": 0.8031431137738116,
+      "call_down_stickiness": 0.8300752435351062,
+      "aggression_frequency": 0.37072820244461546,
+      "preflop_raise_showdown_rate": 0.959804585303216,
+      "fold_to_reraise_rate": 0.08022546826205826,
+      "preflop_aggression_rate": 0.33901887351175386,
+      "flop_aggression_rate": 0.4612091118278085,
+      "turn_aggression_rate": 0.228288,
+      "river_aggression_rate": 0.0,
+      "confidence": 1.0
+    }
+  },
+  "final_returns": {
+    "player_0": 0.0,
+    "player_1": 9.0,
+    "player_2": -6.0,
+    "player_3": -1.0,
+    "player_4": -2.0,
+    "player_5": 0.0
+  },
+  "winners": [
+    "player_1"
+  ],
+  "hero_return": -6.0,
+  "hero_win_share": 0.0,
+  "hero_action_count": 2,
+  "hero_status": "folded",
+  "final_stage": "river",
+  "public_cards": [
+    "CK",
+    "C5",
+    "H7",
+    "D2",
+    "H5"
+  ],
+  "big_blind": 2.0,
+  "hero_initial_stack": 100.0,
+  "num_steps": 8,
+  "showdown_profiles_after": {
+    "player_0": {
+      "showdown_count": 155,
+      "observed_hands": 512,
+      "weak_large_bet_showdown_rate": 0.8452712379811651,
+      "strong_large_bet_showdown_rate": 0.024063951405109578,
+      "preflop_looseness": 0.990267278730613,
+      "call_down_stickiness": 0.9051133899951749,
+      "aggression_frequency": 0.1876974445490302,
+      "preflop_raise_showdown_rate": 0.8174385284033809,
+      "fold_to_reraise_rate": 0.07330915883279891,
+      "preflop_aggression_rate": 0.1043121771791377,
+      "flop_aggression_rate": 0.7234299381917113,
+      "turn_aggression_rate": 0.5082281568,
+      "river_aggression_rate": 0.0,
+      "confidence": 1.0
+    },
+    "player_1": {
+      "showdown_count": 150,
+      "observed_hands": 512,
+      "weak_large_bet_showdown_rate": 0.9253333394279437,
+      "strong_large_bet_showdown_rate": 0.04019881129695069,
+      "preflop_looseness": 0.8754267688169977,
+      "call_down_stickiness": 0.7027550496117358,
+      "aggression_frequency": 0.4521436078772068,
+      "preflop_raise_showdown_rate": 0.9697692523693442,
+      "fold_to_reraise_rate": 0.11093198817085735,
+      "preflop_aggression_rate": 0.45221324727298223,
+      "flop_aggression_rate": 0.4843859247342093,
+      "turn_aggression_rate": 0.44508664028544004,
+      "river_aggression_rate": 0.2376,
+      "confidence": 1.0
+    },
+    "player_2": {
+      "showdown_count": 155,
+      "observed_hands": 512,
+      "weak_large_bet_showdown_rate": 0.9261590381854143,
+      "strong_large_bet_showdown_rate": 0.0019361083792794414,
+      "preflop_looseness": 0.7512194380559676,
+      "call_down_stickiness": 0.9924519972128971,
+      "aggression_frequency": 0.4880433836583832,
+      "preflop_raise_showdown_rate": 0.9986609339838481,
+      "fold_to_reraise_rate": 0.10955379482039541,
+      "preflop_aggression_rate": 0.534303215830325,
+      "flop_aggression_rate": 0.5318061830315142,
+      "turn_aggression_rate": 0.3056979168,
+      "river_aggression_rate": 0.18,
+      "confidence": 1.0
+    },
+    "player_3": {
+      "showdown_count": 150,
+      "observed_hands": 512,
+      "weak_large_bet_showdown_rate": 0.6710163524646264,
+      "strong_large_bet_showdown_rate": 0.148168836708814,
+      "preflop_looseness": 0.8176642885257612,
+      "call_down_stickiness": 0.7606090077051286,
+      "aggression_frequency": 0.2339679324017873,
+      "preflop_raise_showdown_rate": 0.9878825581841537,
+      "fold_to_reraise_rate": 0.04190083122301065,
+      "preflop_aggression_rate": 0.2613379629082665,
+      "flop_aggression_rate": 0.25835273305019635,
+      "turn_aggression_rate": 0.1476,
+      "river_aggression_rate": 0.0,
+      "confidence": 1.0
+    },
+    "player_4": {
+      "showdown_count": 160,
+      "observed_hands": 512,
+      "weak_large_bet_showdown_rate": 0.8242318320794888,
+      "strong_large_bet_showdown_rate": 0.12354250538646247,
+      "preflop_looseness": 0.6950290571570635,
+      "call_down_stickiness": 0.6882587806069487,
+      "aggression_frequency": 0.1399861223310171,
+      "preflop_raise_showdown_rate": 0.7295412705105552,
+      "fold_to_reraise_rate": 0.1190207408905787,
+      "preflop_aggression_rate": 0.09936522409027572,
+      "flop_aggression_rate": 0.45445419038112855,
+      "turn_aggression_rate": 0.3276,
+      "river_aggression_rate": 0.0,
+      "confidence": 1.0
+    },
+    "player_5": {
+      "showdown_count": 161,
+      "observed_hands": 512,
+      "weak_large_bet_showdown_rate": 0.6183884299699296,
+      "strong_large_bet_showdown_rate": 0.03648312340857176,
+      "preflop_looseness": 0.8031431137738116,
+      "call_down_stickiness": 0.8300752435351062,
+      "aggression_frequency": 0.30399712600458473,
+      "preflop_raise_showdown_rate": 0.959804585303216,
+      "fold_to_reraise_rate": 0.08022546826205826,
+      "preflop_aggression_rate": 0.27799547627963817,
+      "flop_aggression_rate": 0.4612091118278085,
+      "turn_aggression_rate": 0.228288,
+      "river_aggression_rate": 0.0,
+      "confidence": 1.0
+    }
+  },
+  "hero_final_strength": null
+}

@@ -1,0 +1,218 @@
+{
+  "seed": 2014,
+  "hero_name": "player_3",
+  "seat_sources": {
+    "player_0": "tight_passive",
+    "player_1": "tight_passive",
+    "player_2": "nit_reg",
+    "player_3": "hero"
+  },
+  "steps": [
+    {
+      "step_index": 0,
+      "actor": "player_2",
+      "actor_source": "nit_reg",
+      "is_hero": false,
+      "street": "preflop",
+      "pot": 3.0,
+      "call_cost": 2.0,
+      "stacks": [
+        99,
+        98,
+        100,
+        100
+      ],
+      "reward_before_action": 0.0,
+      "legal_actions": [
+        "fold",
+        "check_call",
+        "raise_full_pot",
+        "all_in"
+      ],
+      "chosen_action": "fold"
+    },
+    {
+      "step_index": 1,
+      "actor": "player_3",
+      "actor_source": "hero",
+      "is_hero": true,
+      "street": "preflop",
+      "pot": 3.0,
+      "call_cost": 2.0,
+      "stacks": [
+        99,
+        98,
+        100,
+        100
+      ],
+      "reward_before_action": 0.0,
+      "legal_actions": [
+        "fold",
+        "check_call",
+        "raise_full_pot",
+        "all_in"
+      ],
+      "chosen_action": "raise_full_pot",
+      "hero_visible_cards": [
+        "3S",
+        "JH"
+      ],
+      "shaping_penalty": 0.0,
+      "shaping_reason": null,
+      "preflop_strength": 0.20625,
+      "strength_bucket": "weak"
+    },
+    {
+      "step_index": 2,
+      "actor": "player_0",
+      "actor_source": "tight_passive",
+      "is_hero": false,
+      "street": "preflop",
+      "pot": 6.0,
+      "call_cost": 2.0,
+      "stacks": [
+        99,
+        98,
+        100,
+        97
+      ],
+      "reward_before_action": 0.0,
+      "legal_actions": [
+        "fold",
+        "check_call",
+        "raise_half_pot",
+        "raise_full_pot",
+        "all_in"
+      ],
+      "chosen_action": "check_call"
+    },
+    {
+      "step_index": 3,
+      "actor": "player_1",
+      "actor_source": "tight_passive",
+      "is_hero": false,
+      "street": "preflop",
+      "pot": 8.0,
+      "call_cost": 1.0,
+      "stacks": [
+        97,
+        98,
+        100,
+        97
+      ],
+      "reward_before_action": 0.0,
+      "legal_actions": [
+        "fold",
+        "check_call",
+        "raise_half_pot",
+        "raise_full_pot",
+        "all_in"
+      ],
+      "chosen_action": "fold"
+    },
+    {
+      "step_index": 4,
+      "actor": "player_0",
+      "actor_source": "tight_passive",
+      "is_hero": false,
+      "street": "flop",
+      "pot": 8.0,
+      "call_cost": 0.0,
+      "stacks": [
+        97,
+        98,
+        100,
+        97
+      ],
+      "reward_before_action": 0.0,
+      "legal_actions": [
+        "fold",
+        "check_call",
+        "raise_half_pot",
+        "raise_full_pot",
+        "all_in"
+      ],
+      "chosen_action": "check_call"
+    },
+    {
+      "step_index": 5,
+      "actor": "player_3",
+      "actor_source": "hero",
+      "is_hero": true,
+      "street": "flop",
+      "pot": 8.0,
+      "call_cost": 0.0,
+      "stacks": [
+        97,
+        98,
+        100,
+        97
+      ],
+      "reward_before_action": 0.0,
+      "legal_actions": [
+        "fold",
+        "check_call",
+        "raise_half_pot",
+        "raise_full_pot",
+        "all_in"
+      ],
+      "chosen_action": "raise_full_pot",
+      "hero_visible_cards": [
+        "3S",
+        "AH",
+        "JH",
+        "3C",
+        "JC"
+      ],
+      "shaping_penalty": 0.0,
+      "shaping_reason": null
+    },
+    {
+      "step_index": 6,
+      "actor": "player_0",
+      "actor_source": "tight_passive",
+      "is_hero": false,
+      "street": "flop",
+      "pot": 16.0,
+      "call_cost": 8.0,
+      "stacks": [
+        97,
+        98,
+        100,
+        89
+      ],
+      "reward_before_action": 0.0,
+      "legal_actions": [
+        "fold",
+        "check_call",
+        "raise_full_pot",
+        "all_in"
+      ],
+      "chosen_action": "fold"
+    }
+  ],
+  "final_returns": {
+    "player_0": -3.0,
+    "player_1": -2.0,
+    "player_2": 0.0,
+    "player_3": 5.0
+  },
+  "winners": [
+    "player_3"
+  ],
+  "hero_return": 5.0,
+  "hero_win_share": 1.0,
+  "hero_action_count": 2,
+  "hero_status": "alive",
+  "final_stage": "river",
+  "public_cards": [
+    "HA",
+    "CJ",
+    "C3",
+    "DA",
+    "S9"
+  ],
+  "big_blind": 2.0,
+  "hero_initial_stack": 100.0,
+  "num_steps": 7
+}

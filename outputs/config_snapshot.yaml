@@ -1,0 +1,138 @@
+system:
+  device: auto
+env:
+  num_players: 6
+  render_mode: null
+model:
+  hidden_layers:
+  - 128
+  - 128
+  use_layer_norm: true
+ppo:
+  lr: 0.0003
+  gamma: 0.99
+  clip_param: 0.2
+  policy_epochs: 4
+  value_epochs: 4
+  mini_batch_size: 128
+  gae_lambda: 0.95
+  entropy_coef: 0.01
+  reward_scale: 100.0
+  value_loss: huber
+train:
+  seed: 7
+  log_every: 1
+opponents:
+  max_snapshots: 16
+showdown_memory:
+  hero_observation: true
+  ema_alpha: 0.18
+  confidence_scale: 12.0
+eval:
+  episodes: 512
+  deterministic_hero: true
+  selection_metric: bb_per_100
+  selection_window: 3
+  selection_suites:
+  - balanced_reg_pool
+  - anti_bluff_reg_pool
+  - aggressive_calling_station_pool
+  - checkpoint_pool
+  suites:
+  - name: foldy_pool
+    opponent_mix:
+      random: 0.05
+      tight_passive: 0.4
+      nit_reg: 0.35
+      loose_passive: 0.2
+  - name: balanced_reg_pool
+    opponent_mix:
+      solid_reg: 0.55
+      nit_reg: 0.3
+      aggressive: 0.1
+      calling_station: 0.05
+  - name: anti_bluff_reg_pool
+    opponent_mix:
+      nit_reg: 0.45
+      solid_reg: 0.4
+      aggressive: 0.1
+      calling_station: 0.05
+  - name: aggressive_calling_station_pool
+    opponent_mix:
+      aggressive: 0.35
+      calling_station: 0.35
+      loose_passive: 0.2
+      solid_reg: 0.1
+  - name: checkpoint_pool
+    opponent_mix:
+      checkpoint: 0.6
+      solid_reg: 0.2
+      nit_reg: 0.2
+reward_shaping:
+  enabled: true
+  weak_open_threshold: 0.46
+  weak_open_penalty_bb: 0.16
+  weak_call_threshold: 0.36
+  weak_call_penalty_bb: 0.1
+  dominated_defend_threshold: 0.46
+  dominated_defend_penalty_bb: 0.14
+  weak_three_bet_continue_threshold: 0.6
+  weak_three_bet_continue_penalty_bb: 0.2
+  value_aggression_threshold: 0.7
+  value_aggression_bonus_bb: 0.05
+  value_four_bet_threshold: 0.84
+  value_four_bet_bonus_bb: 0.08
+stages:
+- name: heuristic_bootstrap
+  num_iterations: 8
+  episodes_per_batch: 48
+  min_hero_transitions: 256
+  opponent_mix:
+    random: 0.05
+    loose_passive: 0.1
+    tight_passive: 0.24
+    calling_station: 0.16
+    nit_reg: 0.25
+    solid_reg: 0.2
+    aggressive: 0.05
+  snapshot_every: 2
+  checkpoint_every: 2
+  eval_every: 2
+- name: mixed_league
+  num_iterations: 6
+  episodes_per_batch: 48
+  min_hero_transitions: 256
+  opponent_mix:
+    random: 0.03
+    loose_passive: 0.09
+    tight_passive: 0.18
+    calling_station: 0.15
+    nit_reg: 0.19
+    solid_reg: 0.19
+    aggressive: 0.07
+    latest: 0.05
+    checkpoint: 0.05
+  snapshot_every: 2
+  checkpoint_every: 2
+  eval_every: 2
+- name: mixed_league_full
+  num_iterations: 12
+  episodes_per_batch: 48
+  min_hero_transitions: 256
+  opponent_mix:
+    random: 0.03
+    loose_passive: 0.08
+    tight_passive: 0.15
+    calling_station: 0.15
+    nit_reg: 0.18
+    solid_reg: 0.18
+    aggressive: 0.11
+    latest: 0.1
+    checkpoint: 0.1
+  snapshot_every: 2
+  checkpoint_every: 2
+  eval_every: 2
+save:
+  output_dir: multi-agent/outputs
+  checkpoint_every: 2
+  snapshot_every: 2

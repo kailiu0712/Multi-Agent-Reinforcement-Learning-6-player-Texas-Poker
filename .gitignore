@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+outputs/hero_iter_*.pt
+outputs/snapshots/
+.vscode/
+.idea/

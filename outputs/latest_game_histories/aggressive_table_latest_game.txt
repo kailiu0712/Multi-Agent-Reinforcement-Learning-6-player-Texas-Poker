@@ -1,0 +1,23 @@
+Seed: 2014
+Hero seat: player_1
+Seat sources: {'player_0': 'aggressive', 'player_1': 'hero', 'player_2': 'aggressive', 'player_3': 'solid_reg'}
+Hero return: +14.000
+Hero win share: 1.000
+Hero status: alive
+Final stage: river
+Public cards: ['HA', 'CJ', 'C3', 'DA', 'S9']
+Winners: ['player_1']
+Final returns: {'player_0': -12.0, 'player_1': 14.0, 'player_2': -2.0, 'player_3': 0.0}
+
+step 00 | player_2 (aggressive) | preflop | legal=['fold', 'check_call', 'raise_full_pot', 'all_in'] -> chose=check_call | reward_before=+0.000
+step 01 | player_3 (solid_reg) | preflop | legal=['fold', 'check_call', 'raise_full_pot', 'all_in'] -> chose=fold | reward_before=+0.000
+step 02 | player_0 (aggressive) | preflop | legal=['fold', 'check_call', 'raise_half_pot', 'raise_full_pot', 'all_in'] -> chose=raise_full_pot | reward_before=+0.000
+step 03 | player_1 (hero) | preflop | legal=['fold', 'check_call', 'raise_half_pot', 'raise_full_pot', 'all_in'] -> chose=raise_full_pot | reward_before=+0.000
+  hero_visible_cards=['2H', 'TH']
+  preflop_strength=0.255 bucket=weak
+step 04 | player_2 (aggressive) | preflop | legal=['fold', 'check_call', 'raise_full_pot', 'all_in'] -> chose=fold | reward_before=+0.000
+step 05 | player_0 (aggressive) | preflop | legal=['fold', 'check_call', 'raise_half_pot', 'raise_full_pot', 'all_in'] -> chose=check_call | reward_before=+0.000
+step 06 | player_0 (aggressive) | flop | legal=['fold', 'check_call', 'raise_half_pot', 'raise_full_pot', 'all_in'] -> chose=check_call | reward_before=+0.000
+step 07 | player_1 (hero) | flop | legal=['fold', 'check_call', 'raise_half_pot', 'raise_full_pot', 'all_in'] -> chose=raise_full_pot | reward_before=+0.000
+  hero_visible_cards=['AH', '2H', 'TH', '3C', 'JC']
+step 08 | player_0 (aggressive) | flop | legal=['fold', 'check_call', 'raise_full_pot', 'all_in'] -> chose=fold | reward_before=+0.000
